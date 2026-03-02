@@ -12,4 +12,5 @@
 * **Score:** 0.7572 ± 0.0043
 
 ## 📈 Visualizations
-![ROC Curve](roc_curve.png)
+![ROC Curve]
+<img width="703" height="531" alt="ROC Curve" src="https://github.com/user-attachments/assets/0d1c6fe6-a008-440c-9367-f206d6822d92" />
